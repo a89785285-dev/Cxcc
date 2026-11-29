@@ -260,13 +260,14 @@
 - تم إنشاء Issue رقم #4 لتتبع متطلبات LEVEL MODE وشروط القبول.
 - تم إنشاء `PROJECT_PLAN.md` في فرع العمل لتوثيق القيود وخطة التسليم.
 - لم يبدأ تعديل منطق اللعبة أو واجهات LEVEL MODE بعد في هذا التحديث.
+- تم تحديث `.github/workflows/android.yml` ليعمل تلقائياً عند الدفع إلى `feature/infinite-level-mode` أيضاً.
 - لم يتم تعديل `main` أو دمج أي فرع.
 
 ## الملفات التي تعمل عليها
 - `PROJECT_PLAN.md`: خارطة طريق المشروع وشروط القبول.
 - `handoff.md`: سجل حالة التنفيذ والخطوات القادمة.
 - لاحقاً: `BlockMasterView.kt` وملفات Kotlin منفصلة لمنطق تعريف المراحل والتقدم والحفظ.
-- `.github/workflows/android.yml`: يجب توسيع فروع التشغيل لتشمل فرع الميزة قبل اعتماد نتيجة البناء.
+- `.github/workflows/android.yml`: تم توسيع فروع التشغيل لتشمل `feature/infinite-level-mode`.
 
 ## التعديلات التي صارت
 1. إنشاء Issue #4: BLOCK MASTER: LEVEL MODE — Infinite hybrid level progression.
