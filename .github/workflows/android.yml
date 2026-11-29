@@ -2,7 +2,7 @@ name: Build Native Android APK
 
 on:
   push:
-    branches: ["migration/native-android-kotlin"]
+    branches: ["migration/native-android-kotlin", "feature/infinite-level-mode"]
   workflow_dispatch:
 
 permissions:
